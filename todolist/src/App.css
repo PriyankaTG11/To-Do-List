@@ -1,0 +1,66 @@
+/* Center the whole Todo app vertically and horizontally */
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;       /* centers horizontally */
+  justify-content: center;   /* centers vertically */
+  min-height: 100vh;         /* make it full viewport height */
+  margin: 0 auto;            /* center horizontally if width is fixed */
+  padding: 20px;
+  background-color: #f0f4f8; /* light background, change as you like */
+}
+
+/* Style the header */
+.home h2 {
+  margin-bottom: 20px;
+  color: #ffd700; /* gold-ish */
+}
+
+
+.task {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 8px 15px;
+  margin-top: 10px;
+  width: 350px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: background-color 0.3s ease;
+}
+
+.task:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Checkbox area styling */
+.checkbox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.checkbox .icon {
+  color: #ffd700;
+  margin-right: 10px;
+  font-size: 20px;
+}
+
+/* Line-through style for completed tasks */
+.line_through {
+  text-decoration: line-through;
+  color: #ddd;
+}
+
+/* Trash icon styling */
+.task div .icon {
+  cursor: pointer;
+  color: #ff6b6b;
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+
+.task div .icon:hover {
+  color: #ff3b3b;
+}
